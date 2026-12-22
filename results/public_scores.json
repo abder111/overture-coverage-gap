@@ -1,0 +1,22 @@
+{
+ "submissions/batch1/00_baseline.csv": 0.076946856,
+ "submissions/batch1/07_scale.csv": 0.080905386,
+ "submissions/batch1/08_shift_rural.csv": 0.074591913,
+ "submissions/batch1/09_shift_urban.csv": 0.075726388,
+ "submissions/batch1/01_co_ok.csv": 0.076986526,
+ "submissions/batch2/10_blend_v1.csv": 0.071187773,
+ "submissions/batch2/14_poi_struct.csv": 0.073015758,
+ "submissions/batch3/20_blend_v2.csv": 0.070623862,
+ "submissions/batch3/24_fire_nn.csv": 0.071641402,
+ "submissions/batch4/30_blend_v3.csv": 0.074513575,
+ "submissions/batch4/31_blend_v3_safe.csv": 0.073086014,
+ "submissions/batch5/40_blend_v4.csv": 0.07065407,
+ "submissions/batch5/41_v4_co_rest.csv": 0.071615741,
+ "submissions/batch5/42_v4_d50.csv": 0.069725241,
+ "submissions/batch6/50_v5.csv": 0.06937632,
+ "submissions/batch8/80_v5_county_clean.csv": 0.069753433,
+ "submissions/batch8/81_v5_noise_fire.csv": 0.069017318,
+ "submissions/batch8/82_v5_noise_fire_school.csv": 0.069062572,
+ "submissions/batch8/83_v5_noise_big.csv": 0.067878719,
+ "submissions/batch8/84_v5_noise_final.csv": 0.066560184
+}
